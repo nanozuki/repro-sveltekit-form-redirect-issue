@@ -1,0 +1,19 @@
+{
+  "name": "kit-external-redirect-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@sveltejs/adapter-node": "6.0.6",
+    "@sveltejs/kit": "3.5.1",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "svelte": "5.60.2",
+    "vite": "8.4.1"
+  }
+}
